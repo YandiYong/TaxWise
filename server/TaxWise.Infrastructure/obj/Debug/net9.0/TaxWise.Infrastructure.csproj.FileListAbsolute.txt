@@ -1,0 +1,17 @@
+C:\Users\stu21062\source\repos\TaxWise\TaxWise\server\TaxWise.Infrastructure\obj\Debug\net9.0\TaxWise.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\stu21062\source\repos\TaxWise\TaxWise\server\TaxWise.Infrastructure\obj\Debug\net9.0\TaxWise.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\stu21062\source\repos\TaxWise\TaxWise\server\TaxWise.Infrastructure\obj\Debug\net9.0\TaxWise.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\stu21062\source\repos\TaxWise\TaxWise\server\TaxWise.Infrastructure\obj\Debug\net9.0\TaxWise.Infrastructure.AssemblyInfo.cs
+C:\Users\stu21062\source\repos\TaxWise\TaxWise\server\TaxWise.Infrastructure\obj\Debug\net9.0\TaxWise.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\stu21062\source\repos\TaxWise\TaxWise\server\TaxWise.Infrastructure\bin\Debug\net9.0\TaxWise.Infrastructure.deps.json
+C:\Users\stu21062\source\repos\TaxWise\TaxWise\server\TaxWise.Infrastructure\bin\Debug\net9.0\TaxWise.Infrastructure.dll
+C:\Users\stu21062\source\repos\TaxWise\TaxWise\server\TaxWise.Infrastructure\bin\Debug\net9.0\TaxWise.Infrastructure.pdb
+C:\Users\stu21062\source\repos\TaxWise\TaxWise\server\TaxWise.Infrastructure\bin\Debug\net9.0\TaxWise.Application.dll
+C:\Users\stu21062\source\repos\TaxWise\TaxWise\server\TaxWise.Infrastructure\bin\Debug\net9.0\TaxWise.Domain.dll
+C:\Users\stu21062\source\repos\TaxWise\TaxWise\server\TaxWise.Infrastructure\bin\Debug\net9.0\TaxWise.Application.pdb
+C:\Users\stu21062\source\repos\TaxWise\TaxWise\server\TaxWise.Infrastructure\bin\Debug\net9.0\TaxWise.Domain.pdb
+C:\Users\stu21062\source\repos\TaxWise\TaxWise\server\TaxWise.Infrastructure\obj\Debug\net9.0\TaxWise..A0F2067F.Up2Date
+C:\Users\stu21062\source\repos\TaxWise\TaxWise\server\TaxWise.Infrastructure\obj\Debug\net9.0\TaxWise.Infrastructure.dll
+C:\Users\stu21062\source\repos\TaxWise\TaxWise\server\TaxWise.Infrastructure\obj\Debug\net9.0\refint\TaxWise.Infrastructure.dll
+C:\Users\stu21062\source\repos\TaxWise\TaxWise\server\TaxWise.Infrastructure\obj\Debug\net9.0\TaxWise.Infrastructure.pdb
+C:\Users\stu21062\source\repos\TaxWise\TaxWise\server\TaxWise.Infrastructure\obj\Debug\net9.0\ref\TaxWise.Infrastructure.dll

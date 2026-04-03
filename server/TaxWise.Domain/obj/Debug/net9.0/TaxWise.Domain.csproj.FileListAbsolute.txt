@@ -1,0 +1,11 @@
+C:\Users\stu21062\source\repos\TaxWise\TaxWise\server\TaxWise.Domain\bin\Debug\net9.0\TaxWise.Domain.deps.json
+C:\Users\stu21062\source\repos\TaxWise\TaxWise\server\TaxWise.Domain\bin\Debug\net9.0\TaxWise.Domain.dll
+C:\Users\stu21062\source\repos\TaxWise\TaxWise\server\TaxWise.Domain\bin\Debug\net9.0\TaxWise.Domain.pdb
+C:\Users\stu21062\source\repos\TaxWise\TaxWise\server\TaxWise.Domain\obj\Debug\net9.0\TaxWise.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\stu21062\source\repos\TaxWise\TaxWise\server\TaxWise.Domain\obj\Debug\net9.0\TaxWise.Domain.AssemblyInfoInputs.cache
+C:\Users\stu21062\source\repos\TaxWise\TaxWise\server\TaxWise.Domain\obj\Debug\net9.0\TaxWise.Domain.AssemblyInfo.cs
+C:\Users\stu21062\source\repos\TaxWise\TaxWise\server\TaxWise.Domain\obj\Debug\net9.0\TaxWise.Domain.csproj.CoreCompileInputs.cache
+C:\Users\stu21062\source\repos\TaxWise\TaxWise\server\TaxWise.Domain\obj\Debug\net9.0\TaxWise.Domain.dll
+C:\Users\stu21062\source\repos\TaxWise\TaxWise\server\TaxWise.Domain\obj\Debug\net9.0\refint\TaxWise.Domain.dll
+C:\Users\stu21062\source\repos\TaxWise\TaxWise\server\TaxWise.Domain\obj\Debug\net9.0\TaxWise.Domain.pdb
+C:\Users\stu21062\source\repos\TaxWise\TaxWise\server\TaxWise.Domain\obj\Debug\net9.0\ref\TaxWise.Domain.dll

@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "0qVHbbrZZW0=",
+  "success": true,
+  "projectFilePath": "c:\\Users\\stu21062\\source\\repos\\TaxWise\\TaxWise\\server\\TaxWise.Api\\TaxWise.Api.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\stu21062\\.nuget\\packages\\microsoft.aspnetcore.openapi\\9.0.14\\microsoft.aspnetcore.openapi.9.0.14.nupkg.sha512",
+    "C:\\Users\\stu21062\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\9.0.4\\microsoft.extensions.dependencyinjection.abstractions.9.0.4.nupkg.sha512",
+    "C:\\Users\\stu21062\\.nuget\\packages\\microsoft.openapi\\1.6.17\\microsoft.openapi.1.6.17.nupkg.sha512"
+  ],
+  "logs": []
+}

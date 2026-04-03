@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "voE8cha3OoQ=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\stu21062\\source\\repos\\TaxWise\\TaxWise\\server\\TaxWise.Infrastructure\\TaxWise.Infrastructure.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\stu21062\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\9.0.4\\microsoft.extensions.dependencyinjection.abstractions.9.0.4.nupkg.sha512"
+  ],
+  "logs": []
+}
